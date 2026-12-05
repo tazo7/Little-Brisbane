@@ -1,0 +1,47 @@
+data/raw:
+total 220456
+drwxr-xr-x 2 runner runner      4096 Dec  5 10:14 .
+drwxr-xr-x 5 runner runner      4096 Dec  5 10:18 ..
+-rw-r--r-- 1 runner runner    253256 Dec  5 10:13 aero.json
+-rw-r--r-- 1 runner runner     36690 Dec  5 10:13 art.json
+-rw-r--r-- 1 runner runner    661923 Dec  5 10:14 bin_days.json
+-rw-r--r-- 1 runner runner    452794 Dec  5 10:13 bridges.json
+-rw-r--r-- 1 runner runner  57075626 Dec  5 10:13 buildings.json
+-rw-r--r-- 1 runner runner 103007639 Dec  5 10:14 buildings_extra.json
+-rw-r--r-- 1 runner runner   3677328 Dec  5 10:14 character.json
+-rw-r--r-- 1 runner runner     32329 Dec  5 10:14 council_art.json
+-rw-r--r-- 1 runner runner    309689 Dec  5 10:14 council_trees.json
+-rw-r--r-- 1 runner runner     19767 Dec  5 10:14 dog_parks.json
+-rw-r--r-- 1 runner runner     38680 Dec  5 10:13 ferry.json
+-rw-r--r-- 1 runner runner   1683704 Dec  5 10:13 golf.json
+-rw-r--r-- 1 runner runner  11191948 Dec  5 10:13 green.json
+-rw-r--r-- 1 runner runner     20385 Dec  5 10:14 heritage.json
+-rw-r--r-- 1 runner runner  20407924 Dec  5 10:13 paths.json
+-rw-r--r-- 1 runner runner    866572 Dec  5 10:13 play.json
+-rw-r--r-- 1 runner runner    461274 Dec  5 10:13 power.json
+-rw-r--r-- 1 runner runner    873651 Dec  5 10:13 rail.json
+-rw-r--r-- 1 runner runner  21112784 Dec  5 10:13 roads.json
+-rw-r--r-- 1 runner runner    513959 Dec  5 10:13 signals.json
+-rw-r--r-- 1 runner runner   1179274 Dec  5 10:13 trees.json
+-rw-r--r-- 1 runner runner   1813076 Dec  5 10:13 water.json
+-rw-r--r-- 1 runner runner      9807 Dec  5 10:14 wiki_art.json
+
+dist:
+total 43484
+drwxr-xr-x  3 runner runner     4096 Dec  5 10:19 .
+drwxr-xr-x 11 runner runner     4096 Dec  5 10:19 ..
+-rw-r--r--  1 runner runner     4466 Dec  5 10:19 bake_log.txt
+-rw-r--r--  1 runner runner      189 Dec  5 10:19 check_log.txt
+-rw-r--r--  1 runner runner     6424 Dec  5 10:19 extras_log.txt
+-rw-r--r--  1 runner runner      697 Dec  5 10:19 fetch_log.txt
+-rw-r--r--  1 runner runner        0 Dec  5 10:19 files.txt
+-rw-r--r--  1 runner runner     1700 Dec  5 10:19 flood_log.txt
+-rw-r--r--  1 runner runner    15697 Dec  5 10:19 gtfs_log.txt
+-rw-r--r--  1 runner runner     3588 Dec  5 10:19 icon.png
+-rw-r--r--  1 runner runner 22532779 Dec  5 10:19 index.html
+-rw-r--r--  1 runner runner     2028 Dec  5 10:19 overture_log.txt
+-rw-r--r--  1 runner runner   220808 Dec  5 10:19 share.jpg
+drwxr-xr-x  2 runner runner     4096 Dec  5 10:19 sounds
+-rw-r--r--  1 runner runner 18187074 Dec  5 10:19 tiny_brisbane.json
+-rw-r--r--  1 runner runner  3506337 Dec  5 10:19 tiny_transit.json
+-rw-r--r--  1 runner runner     1850 Dec  5 10:19 trees_log.txt

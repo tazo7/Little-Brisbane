@@ -1,0 +1,23 @@
+Grid 728 x 890 cells of 40 m
+February 2022:
+  portal search for 2022: ['flood-awareness-historic-brisbane-river-and-creek-floods-feb-2022']
+  flood-awareness-historic-brisbane-river-and-creek-floods-feb-2022 (box filter): <HTTPError 400: 'Bad Request'>
+  flood-awareness-historic-brisbane-river-and-creek-floods-feb-2022 (whole city): 0.0 MB, 0 shapes
+  flood-awareness-historic-brisbane-river-and-creek-floods-feb-2022 (box filter): <HTTPError 400: 'Bad Request'>
+  flood-awareness-historic-brisbane-river-and-creek-floods-feb-2022 (whole city): 0.0 MB, 0 shapes
+  no outline found; this flood is left out
+January 2011:
+  portal search for 2011: ['flood-awareness-historic-brisbane-river-floods-jan-2011']
+  flood-awareness-historic-brisbane-river-floods-jan-2011 (box filter): <HTTPError 400: 'Bad Request'>
+  flood-awareness-historic-brisbane-river-floods-jan-2011 (whole city): 0.0 MB, 0 shapes
+  flood-awareness-historic-brisbane-river-floods-jan-2011 (box filter): <HTTPError 400: 'Bad Request'>
+  flood-awareness-historic-brisbane-river-floods-jan-2011 (whole city): 0.0 MB, 0 shapes
+  no outline found; this flood is left out
+January 1974:
+  portal search for 1974: ['flood-awareness-historic-brisbane-river-floods-jan-1974']
+  flood-awareness-historic-brisbane-river-floods-jan-1974 (box filter): <HTTPError 400: 'Bad Request'>
+  flood-awareness-historic-brisbane-river-floods-jan-1974 (whole city): 0.0 MB, 0 shapes
+  flood-awareness-historic-brisbane-river-floods-jan-1974 (box filter): <HTTPError 400: 'Bad Request'>
+  flood-awareness-historic-brisbane-river-floods-jan-1974 (whole city): 0.0 MB, 0 shapes
+  no outline found; this flood is left out
+WARNING: no flood outlines were baked.

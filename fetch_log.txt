@@ -1,0 +1,20 @@
+Downloading https://download.bbbike.org/osm/bbbike/Brisbane/Brisbane.osm.pbf ...
+  52.4 MB
+Extract covers lon 152.720 to 153.330, lat -27.730 to -27.170
+water: 1237 elements, 1.8 MB
+green: 11562 elements, 11.2 MB
+roads: 58984 elements, 21.1 MB
+rail: 2164 elements, 0.9 MB
+ferry: 95 elements, 0.0 MB
+bridges: 597 elements, 0.5 MB
+buildings: 135078 elements, 57.1 MB
+aero: 409 elements, 0.3 MB
+trees: 10940 elements, 1.2 MB
+signals: 4885 elements, 0.5 MB
+paths: 56241 elements, 20.4 MB
+art: 233 elements, 0.0 MB
+play: 4092 elements, 0.9 MB
+power: 1856 elements, 0.5 MB
+golf: 1871 elements, 1.7 MB
+Buildings kept 134128, dropped as small and far from the centre 0
+Done in 61 s. Next: python3 bake.py
