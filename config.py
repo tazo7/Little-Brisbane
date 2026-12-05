@@ -3,7 +3,7 @@
 # Bounding box of the diorama (south, west, north, east), WGS84 degrees.
 # Greater Brisbane, about 29 km by 27 km: Mt Coot-tha in the west, the Port of Brisbane
 # in the east, the airport in the north and Toohey Forest in the south.
-BBOX = (-27.575, 152.910, -27.330, 153.205)
+BBOX = (-27.650, 152.910, -27.330, 153.205)
 
 # The centre. Outside it, buildings smaller than OUTER_MIN_BUILDING_AREA and lower than
 # OUTER_TALL are dropped. Raise the area (450 worked well) if phones struggle.
